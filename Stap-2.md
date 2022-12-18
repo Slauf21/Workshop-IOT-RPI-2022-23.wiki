@@ -27,4 +27,4 @@ def hallo(message):
     bot.send_photo(chat_id, photo=open('/home/pem/Desktop/pem_python/image.jpg', 'rb'))
 ```
 
-Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/d5582d870fb66c71ffda90830a7b3d590b0ce82f/Python_bot/Oplossingen/stap2.py) indien het niet lukt.
+Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/a9d6faf3b3a60223d2f820b9a599da694d3ea902/Python_bot/Oplossingen/stap2.py) indien het niet lukt.
