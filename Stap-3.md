@@ -11,19 +11,23 @@ import Adafruit_DHT
 
 Vul de code aan met:
 
+We maken als eerst een variabele 'dht_sensor' aan waarin we DHT11 aan koppelen uit de bibliotheek. Vervolgens maken we een tweede variabele aan waarin we een pinnummer aan koppelen. Deze pinnummer is de pin op de Raspberry Pi die verbonden is met de data pin van de sensor.
+
 ```javascript
 # DHT declareren
 dht_sensor = Adafruit_DHT.DHT11
 # GPIO voor dht sensor
 gpio_sensor = 18
 ```
+**Oefening**
+
+Maak nu zelf een commando aan die reageert indien er '/temperatuur' ingevoerd wordt. Voeg onderstaande regels toe in je functie om de meting waar te maken.
+
 ```javascript
-# Commando voor DHT
-@bot.message_handler(commands=['temperatuur'])
-def hallo(message):
-    bot.reply_to(message, "Temperatuur wordt gemeten...")
-    # Meting
-    humidity, temperature = Adafruit_DHT.read_retry(dht_sensor, gpio_sensor)
-    # Meting sturen via telegram
-    bot.reply_to(message, 'Temp={0:0.1f}°C  Humidity={1:0.1f}%'.format(temperature, humidity))
+# Meting
+humidity, temperature = Adafruit_DHT.read_retry(dht_sensor, gpio_sensor)
+# Meting sturen via telegram
+bot.reply_to(message, 'Temp={0:0.1f}°C  Humidity={1:0.1f}%'.format(temperature, humidity))
 ```
+
+Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/a9d6faf3b3a60223d2f820b9a599da694d3ea902/Python_bot/Oplossingen/stap3.py) indien het niet lukt.
