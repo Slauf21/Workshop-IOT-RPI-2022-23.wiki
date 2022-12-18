@@ -32,4 +32,4 @@ def foto(message):
 ```
 *Bij elk nieuwe foto wordt hetzelfde foto overgeschreven.*
 
-Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/a9d6faf3b3a60223d2f820b9a599da694d3ea902/Python_bot/Oplossingen/stap2.py) indien het niet lukt.
+Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/76e753d24e192186339e583abe5096ec52e6576b/Python_bot/Oplossingen/stap2.py) indien het niet lukt.
