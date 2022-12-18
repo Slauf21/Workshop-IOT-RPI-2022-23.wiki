@@ -4,7 +4,7 @@ Om nu commando's te versturen en te ontvangen gaan we een stukje code toevoegen 
 
 Vul de code aan met:
 
-We maken een 'bot.message_handler' aan om  om telegramberichten af te handelen. Hierin zit een functie die een vaste antwoord stuurt indien je '/hallo' stuurt via Telegram.
+We maken een 'bot.message_handler' aan om  om telegramberichten af te handelen. Hierin zit een functie die een vast antwoord stuurt indien je '/hallo' stuurt via Telegram.
 
 ```javascript
 # Commando voor simpele reply
