@@ -1,1 +1,1 @@
-# Temperatuur/vochtigheid
+# Temperatuur en vochtigheid
