@@ -30,4 +30,4 @@ humidity, temperature = Adafruit_DHT.read_retry(dht_sensor, gpio_sensor)
 bot.reply_to(message, 'Temp={0:0.1f}°C  Humidity={1:0.1f}%'.format(temperature, humidity))
 ```
 
-Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/a9d6faf3b3a60223d2f820b9a599da694d3ea902/Python_bot/Oplossingen/stap3.py) indien het niet lukt.
+Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/76e753d24e192186339e583abe5096ec52e6576b/Python_bot/Oplossingen/stap3.py) indien het niet lukt.
