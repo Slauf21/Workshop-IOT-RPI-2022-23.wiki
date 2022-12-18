@@ -1,6 +1,13 @@
 # Bot commando
 
-Om nu commando's te versturen en te ontvangen gaan we een stukje code toevoegen aan de code (Workshop.py) waarmee je gestart was in de workshop.
+Om nu commando's te versturen en te ontvangen gaan we een stukje code toevoegen aan de code (Workshop.py) waarmee je gestart was.
+
+We importeren als eerst 'telebot' om functies van deze bibliotheek te gebruiken om bijvoorbeeld een bericht te sturen via Telegram.
+
+```javascript
+import telebot
+```
+*Niet toevoegen.*
 
 Vul de code aan met:
 
