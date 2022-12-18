@@ -2,4 +2,4 @@
 
 Hier bevinden zich verschillende delen code die je per een afwerkt.
 
-1. Aanmaken van een bot commando.
+[1. Aanmaken van een bot commando.](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/wiki/Stap-1)
