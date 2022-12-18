@@ -2,7 +2,7 @@
 
 Nu gaan we verder met het maken van een foto met de PiCamera en deze door te sturen via Telegram.
 
-Om de PiCamera te kunnen gebruiken importeren we onderstaande bibliotheek:
+Om de PiCamera te kunnen gebruiken importeren we onderstaande bibliotheek.
 
 ```javascript
 from picamera import PiCamera
