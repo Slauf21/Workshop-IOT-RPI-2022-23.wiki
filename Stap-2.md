@@ -23,7 +23,7 @@ Als tweede gaan we een nieuwe commando aanmaken die bij '/foto' weer een vast an
 ```javascript
 # Commando voor foto
 @bot.message_handler(commands=['foto'])
-def hallo(message):
+def foto(message):
     bot.reply_to(message, "Foto is onderweg...")
     # Capture
     camera.capture('/home/pem/Desktop/pem_python/image.jpg')
