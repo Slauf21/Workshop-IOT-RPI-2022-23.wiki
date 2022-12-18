@@ -19,4 +19,4 @@ bot.polling()
 ```
 
 
-[Oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/d5582d870fb66c71ffda90830a7b3d590b0ce82f/Python_bot/Oplossingen/stap1.py)
+Hier de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/d5582d870fb66c71ffda90830a7b3d590b0ce82f/Python_bot/Oplossingen/stap1.py) indien het niet lukt.
