@@ -4,13 +4,19 @@ Om nu commando's te versturen en te ontvangen gaan we een stukje code toevoegen 
 
 Vul de code aan met:
 
+We maken een 'bot.message_handler' aan om  om telegramberichten af te handelen. Hierin zit een functie die een vaste antwoord stuurt indien je '/hallo' stuurt via Telegram.
+
 ```javascript
 # Commando voor simpele reply
 @bot.message_handler(commands=['hallo'])
 def hallo(message):
     bot.reply_to(message, "Hi from TELEBOT!!!!!!")
 ```
+Voeg 'bot.polling' toe aan het einde van de code om de programma continu te laten lopen. Op deze manier kan je constant handelingen uitvoeren.
 
+```javascript
+bot.polling()
+```
 
 
 [Oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/d5582d870fb66c71ffda90830a7b3d590b0ce82f/Python_bot/Oplossingen/stap1.py)
