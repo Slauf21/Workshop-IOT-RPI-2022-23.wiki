@@ -18,6 +18,8 @@ We stellen als eerste de resolutie van de camera in.
 camera = PiCamera()
 camera.resolution = (640,480)
 ```
+Als tweede gaan we een nieuwe commando aanmaken die bij '/foto' weer een vast antwoord zal sturen. Hierna zal er een foto gemaakt worden met 'camera.capture' en opgeslagen worden op het bureaublad van de Raspberry Pi. Vervolgens wordt deze foto gestuurd via Telegram. Het is belangrijk om hier twee keer de juiste bestandslocatie mee te geven.
+
 ```javascript
 # Commando voor foto
 @bot.message_handler(commands=['foto'])
