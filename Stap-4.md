@@ -28,5 +28,8 @@ def relais_aan(message):
     bot.reply_to(message, "Relais wordt aangezet")
     GPIO.output(gpio_relais, GPIO.HIGH)
 ```
+<ins> Herinnering: </ins>
+
+Je moet de code opnieuw slepen en overschrijven m.b.v. FileZilla en runnen met 'python3 Workshop.py'
 
 Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/d789bd7a4046de98fb30a543aa9815e90b4f666f/Python_bot/Oplossingen/stap4.py) indien het niet lukt.
