@@ -2,7 +2,7 @@
 
 Vervolgens gaan we aan de slag met een relais. Hiermee kunnen we bijvoorbeeld een lamp mee aansturen.
 
-We importeren de nodige bibliotheek van de relais. Deze bibliotheek is een standaard voor het activeren van pinnen op de Raspberry Pi.
+We importeren de nodige bibliotheek van het relais. Deze bibliotheek is een standaard voor het activeren van pinnen op de Raspberry Pi.
 
 ```javascript
 import RPi.GPIO as GPIO
@@ -17,7 +17,7 @@ GPIO.setup(gpio_relais, GPIO.OUT)
 ```
 **Oefening**
 
-Onderstaande een commando om een relais aan te zetten. Implementeer nu een tweede commando die de relais uit kan zetten.
+Onderstaande een commando om een relais aan te zetten. Implementeer nu een tweede commando die het relais uit kan zetten.
 
 ```javascript
 # Commando voor aanzetten relais
