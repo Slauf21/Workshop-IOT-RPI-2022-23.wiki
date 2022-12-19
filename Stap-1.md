@@ -25,6 +25,6 @@ Voeg 'bot.polling' toe aan het einde van de code om de programma continu te late
 bot.polling()
 ```
 
-Nu kan je naar je telegram bot het nieuwe commando **/hallo** sturen.
+Nu kan je naar je telegram bot het nieuwe commando '/hallo' sturen.
 
 Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/ad57598d8c386ad822c08607d8b547e3f1a9d2cc/Python_bot/Oplossingen/stap1.py) indien het niet lukt.
