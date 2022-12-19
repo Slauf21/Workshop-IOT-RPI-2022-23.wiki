@@ -11,7 +11,7 @@ import telebot
 
 Vul de code aan met:
 
-We maken een 'bot.message_handler' aan om  om telegramberichten af te handelen. Dit kunnen we met andere woorden ook ons eerste commando noemen. Hierin zit een functie die een vast antwoord stuurt indien je '/hallo' stuurt via Telegram.
+We maken een 'bot.message_handler' aan om  om telegramberichten af te handelen. Dit kunnen we met andere woorden ook ons eerste commando noemen. Hierin zit een functie die een vast antwoord stuurt indien je '/hallo' stuurt via Telegram. Voeg deze code onder de **Commandos** gedeelte in het programma.
 
 ```javascript
 # Commando voor simpele reply
