@@ -13,7 +13,7 @@ from picamera import PiCamera
 
 Vul de code aan met:
 
-We stellen als eerste de resolutie van de camera in.
+We stellen als eerste de resolutie van de camera in. Dit is een declaratie. Dus voeg dit stuk code onder de **Declaratie** gedeelte.
 
 ```javascript
 # Resolutie camera instellen
