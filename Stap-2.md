@@ -37,6 +37,7 @@ def foto(message):
 <ins> Herinnering: </ins>
 
 De bot.polling() regel moet altijd helemaal vanonder staan.
+
 Je moet de code opnieuw slepen en overschrijven m.b.v. FileZilla en runnen met 'python3 Workshop.py'
 
 Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/76e753d24e192186339e583abe5096ec52e6576b/Python_bot/Oplossingen/stap2.py) indien het niet lukt.
