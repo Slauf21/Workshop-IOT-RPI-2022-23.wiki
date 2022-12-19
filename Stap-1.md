@@ -25,6 +25,10 @@ Voeg 'bot.polling' toe aan het einde van de code om de programma continu te late
 bot.polling()
 ```
 
-Nu kan je in Telegram bot het nieuwe commando '/hallo' sturen. Run je code als volgt: 'python3 Workshop.py'
+Nu kan je in Telegram bot het nieuwe commando '/hallo' sturen.
+
+<ins> Herinnering: </ins>
+
+Je moet de code opnieuw slepen en overschrijven m.b.v. FileZilla en runnen met 'python3 Workshop.py'
 
 Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/ad57598d8c386ad822c08607d8b547e3f1a9d2cc/Python_bot/Oplossingen/stap1.py) indien het niet lukt.
