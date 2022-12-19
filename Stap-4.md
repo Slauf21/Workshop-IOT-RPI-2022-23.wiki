@@ -9,6 +9,8 @@ import RPi.GPIO as GPIO
 ```
 *Niet toevoegen.*
 
+We koppelen pinnummer 21 aan 'gpio_relais'. Verder wordt deze pin als uitgang (GPIO.OUT) gezet.
+
 ```javascript
 # Relais declareren
 GPIO.setmode(GPIO.BCM)
