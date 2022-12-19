@@ -2,6 +2,8 @@
 
 Nu gaan we verder met het maken van een foto met de PiCamera en deze door te sturen via Telegram.
 
+Om een lopend programma te stoppen moet je in de putty terminal de sneltoets ctrl+C gebruiken.
+
 Om de PiCamera te kunnen gebruiken importeren we onderstaande bibliotheek.
 
 ```javascript
@@ -35,6 +37,5 @@ def foto(message):
 <ins> Herinnering: </ins>
 
 Je moet de code opnieuw slepen en overschrijven m.b.v. FileZilla en runnen met 'python3 Workshop.py'
-Om een lopend programma te stoppen moet je in de putty terminal de sneltoets ctrl+C gebruiken.
 
 Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/76e753d24e192186339e583abe5096ec52e6576b/Python_bot/Oplossingen/stap2.py) indien het niet lukt.
