@@ -26,9 +26,9 @@ Als tweede gaan we een nieuwe commando aanmaken die bij '/foto' weer een vast an
 def foto(message):
     bot.reply_to(message, "Foto is onderweg...")
     # Capture
-    camera.capture('/home/pem/Desktop/pem_python/image.jpg')
+    camera.capture('/home/pem/Desktop/image.jpg')
     # Foto sturen via telegram
-    bot.send_photo(chat_id, photo=open('/home/pem/Desktop/pem_python/image.jpg', 'rb'))
+    bot.send_photo(chat_id, photo=open('/home/pem/Desktop/image.jpg', 'rb'))
 ```
 *Bij elk nieuwe foto wordt hetzelfde foto overgeschreven.*
 
