@@ -1,8 +1,14 @@
 # Relais aansturen
 
+Vervolgens gaan we aan de slag met een relais. Hiermee kunnen we bijvoorbeeld een lamp mee aansturen.
+
+We importeren de nodige bibliotheek van de relais. Deze bibliotheek is een standaard voor het activeren van pinnen op de Raspberry Pi.
+
 ```javascript
 import RPi.GPIO as GPIO
 ```
+*Niet toevoegen.*
+
 ```javascript
 # Relais declareren
 GPIO.setmode(GPIO.BCM)
