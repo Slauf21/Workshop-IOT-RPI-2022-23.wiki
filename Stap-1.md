@@ -19,7 +19,7 @@ We maken een 'bot.message_handler' aan om  om telegramberichten af te handelen. 
 def hallo(message):
     bot.reply_to(message, "Hi from TELEBOT!!!!!!")
 ```
-Voeg 'bot.polling' toe aan het einde van de code om de programma continu te laten lopen. Op deze manier kan je constant handelingen uitvoeren.
+Voeg 'bot.polling' toe aan het einde van de code om het programma continu te laten lopen. Op deze manier kan je constant handelingen uitvoeren.
 
 ```javascript
 bot.polling()
