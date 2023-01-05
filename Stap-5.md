@@ -30,7 +30,7 @@ def motion_aan(message):
     # ROEP HIER FUNCTIE OP
 ```
 
-Binnen de functie 'motion_det' zorgt de while lus dat onderstaande continu uitgevoerd wordt. Met 'if pir.motion_detected' wordt er afgevraagd of er bewegings is en indien er beweging is zal er een bericht met het uur gestuurd worden. Er wordt een vertraging gezet in de functie van 3 seconden met 'time.sleep'. Dit is nodig zodat we geen oneindig veel berichten ontvangen.
+Binnen de functie 'motion_det' zorgt de while lus dat onderstaande continu uitgevoerd wordt. Met 'if pir.motion_detected' wordt er afgevraagd of er beweging is en indien er beweging is zal er een bericht met het uur gestuurd worden. Er wordt een vertraging gezet in de functie van 3 seconden met 'time.sleep'. Dit is nodig zodat we geen oneindig veel berichten ontvangen.
 ```javascript
 # Aansturen bewegingssensor
 def motion_det():
