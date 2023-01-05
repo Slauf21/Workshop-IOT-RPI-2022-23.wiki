@@ -32,4 +32,4 @@ def relais_aan(message):
 
 Je moet de code opnieuw slepen en overschrijven m.b.v. FileZilla en runnen met 'python3 Workshop.py'
 
-Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/d789bd7a4046de98fb30a543aa9815e90b4f666f/Python_bot/Oplossingen/stap4.py) indien het niet lukt.
+Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/e2ab2abe0c932588d678145c5b5319fd4923281a/Python_bot/Oplossingen/stap4.py) indien het niet lukt.
