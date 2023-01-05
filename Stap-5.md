@@ -16,13 +16,18 @@ We koppelen pinnummer 24 aan 'pir'.
 pir = MotionSensor(24)
 ```
 
+**Oefening**
+
+We maken een commando aan om de beweginssensor aan te zetten met 'motion_aan'. Wanneer deze commando wordt opgeroepen zal er een functie 'motion_det' beginnen waarin de sensor zal uitgelezen worden. Voeg nu onderaan deze functie toe.
+
+*Functies kan je oproepen door de naam gevolgd met '()' te implementeren in je code.*
 
 ```javascript
 # Commando voor aanzetten beweginssensor
 @bot.message_handler(commands=['motion_aan'])
 def motion_aan(message):
     bot.reply_to(message, "Bewegingssensor wordt aangezet")
-    motion_det()
+    # ROEP HIER FUNCTIE OP
 ```
 
 ```javascript
