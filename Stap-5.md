@@ -18,29 +18,26 @@ pir = MotionSensor(24)
 
 **Oefening**
 
-We maken een commando aan om de beweginssensor aan te zetten met 'motion_aan'. Wanneer deze commando wordt opgeroepen zal er een functie 'motion_det' beginnen waarin de sensor zal uitgelezen worden. Voeg nu onderaan deze functie toe.
+We maken een commando aan om de bewegingssensor aan te zetten met 'motion_aan'. Wanneer deze commando wordt opgeroepen zal er een functie 'motion_det' beginnen waarin de sensor zal uitgelezen worden. Voeg nu onderaan deze functie toe.
 
 *Functies kan je oproepen door de naam gevolgd met '()' te implementeren in je code.*
 
 ```javascript
-# Commando voor aanzetten beweginssensor
+# Commando voor aanzetten bewegingssensor
 @bot.message_handler(commands=['motion_aan'])
 def motion_aan(message):
     bot.reply_to(message, "Bewegingssensor wordt aangezet")
     # ROEP HIER FUNCTIE OP
 ```
 
+Binnen de functie 'motion_det' zorgt de while lus dat onderstaande continu uitgevoerd wordt. Met 'if pir.motion_detected' wordt er afgevraagd of er bewegings is en indien er beweging is zal er een bericht met het uur gestuurd worden. Er wordt een vertraging gezet in de functie van 3 seconden met 'time.sleep'. Dit is nodig zodat we geen oneindig veel berichten ontvangen.
 ```javascript
-# Aansturen beweginssensor
+# Aansturen bewegingssensor
 def motion_det():
-    try:
-        while True:
-            if pir.motion_detected:
-                bot.send_message(chat_id, text = "Beweging gedetecteerd! -> " + " " + (time.strftime("%H:%M:%S")))
-                time.sleep(3)
-            else:
-                time.sleep(3)
-
-    except KeyboardInterrupt:
-        print('interrupted!')
+    while True:
+        if pir.motion_detected:
+            bot.send_message(chat_id, text = "Beweging gedetecteerd! -> " + " " + (time.strftime("%H:%M:%S")))
+            time.sleep(3)
+        else:
+            time.sleep(3)
 ```
