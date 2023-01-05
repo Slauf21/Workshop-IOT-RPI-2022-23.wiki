@@ -41,3 +41,9 @@ def motion_det():
         else:
             time.sleep(3)
 ```
+
+<ins> Herinnering: </ins>
+
+Je moet de code opnieuw slepen en overschrijven m.b.v. FileZilla en runnen met 'python3 Workshop.py'
+
+Hier is de [oplossing](https://github.com/Slauf21/Workshop-IOT-RPI-2022-23/blob/907884e49cd3015d4a9acb1288c0e78f32a3b8c6/Python_bot/Oplossingen/stap5.py) indien het niet lukt.
